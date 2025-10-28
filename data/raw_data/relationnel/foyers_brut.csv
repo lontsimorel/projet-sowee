@@ -1,0 +1,501 @@
+id_foyer,code_postal,ville,type_logement,surface_m2,nb_occupants,type_chauffage
+F00001,59000,Lille,Studio,101,1,Bois
+F00002,67000,Strasbourg,Studio,122,4,Électrique
+F00003,75000,Paris,Appartement,79,4,Électrique
+F00004,44000,Nantes,Maison,194,5,Bois
+F00005,33000,Bordeaux,Maison,175,5,Gaz
+F00006,69000,Lyon,Studio,103,3,Gaz
+F00007,38000,Grenoble,Appartement,109,5,Électrique
+F00008,38000,Grenoble,Maison,23,1,Bois
+F00009,06000,Nice,Appartement,51,1,Gaz
+F00010,38000,Grenoble,Maison,134,1,Pompe à chaleur
+F00011,31000,Toulouse,Appartement,61,2,Gaz
+F00012,38000,Grenoble,Appartement,186,6,Pompe à chaleur
+F00013,75000,Paris,Maison,77,2,Pompe à chaleur
+F00014,31000,Toulouse,Maison,27,4,Gaz
+F00015,31000,Toulouse,Appartement,147,2,Gaz
+F00016,06000,Nice,Appartement,80,6,Gaz
+F00017,69000,Lyon,Appartement,159,6,Gaz
+F00018,06000,Nice,Maison,32,2,Bois
+F00019,33000,Bordeaux,Studio,116,2,Pompe à chaleur
+F00020,67000,Strasbourg,Studio,87,1,Bois
+F00021,35000,Rennes,Maison,30,1,Pompe à chaleur
+F00022,75000,Paris,Appartement,155,5,Électrique
+F00023,38000,Grenoble,Studio,61,2,Gaz
+F00024,35000,Rennes,Studio,66,3,Pompe à chaleur
+F00025,44000,Nantes,Maison,68,2,Électrique
+F00026,35000,Rennes,Maison,137,3,Pompe à chaleur
+F00027,38000,,Maison,131,1,Gaz
+F00028,59000,Lille,Maison,92,2,Électrique
+F00029,69000,Lyon,Appartement,54,4,Pompe à chaleur
+F00030,06000,Nice,Maison,168,2,Bois
+F00031,67000,Strasbourg,Maison,135,6,Électrique
+F00032,44000,Nantes,Maison,43,3,Pompe à chaleur
+F00033,69000,Lyon,Studio,186,1,Électrique
+F00034,44000,Nantes,Studio,146,1,Bois
+F00035,44000,Nantes,Appartement,54,2,Gaz
+F00036,67000,Strasbourg,Maison,93,5,Gaz
+F00037,59000,Lille,Appartement,79,2,Électrique
+F00038,38000,Grenoble,Studio,103,4,Pompe à chaleur
+F00039,69000,Lyon,Studio,177,5,Bois
+F00040,75000,Paris,Studio,158,4,Gaz
+F00041,44000,Nantes,Studio,183,1,Électrique
+F00042,31000,Toulouse,Studio,45,1,Électrique
+F00043,75000,Paris,Appartement,147,5,Bois
+F00044,ABCDE,Lyon,Maison,90,1,Gaz
+F00045,06000,Nice,Appartement,150,6,Bois
+F00046,44000,Nantes,Maison,157,3,Pompe à chaleur
+F00047,67000,Strasbourg,Appartement,41,1,Gaz
+F00048,35000,Rennes,Appartement,193,1,Gaz
+F00049,06000,Nice,Appartement,97,6,Bois
+F00050,67000,Strasbourg,Appartement,grand,1,Bois
+F00051,31000,Toulouse,Studio,113,3,Électrique
+F00052,75000,Paris,Studio,114,2,Gaz
+F00053,69000,Lyon,Appartement,92,4,Électrique
+F00054,33000,Bordeaux,Studio,165,2,Pompe à chaleur
+F00055,75000,Paris,Studio,69,3,Pompe à chaleur
+F00056,31000,Toulouse,Maison,24,4,Pompe à chaleur
+F00057,69000,Lyon,Appartement,163,3,Pompe à chaleur
+F00058,31000,Toulouse,Studio,154,1,Bois
+F00059,75000,Paris,Appartement,60,4,Gaz
+F00060,35000,Rennes,Maison,74,1,Électrique
+F00061,75000,Paris,Appartement,98,3,Électrique
+F00062,33000,Bordeaux,Studio,144,5,Pompe à chaleur
+F00063,44000,Nantes,Appartement,22,5,Électrique
+F00064,44000,Nantes,Studio,40,5,Bois
+F00065,35000,Rennes,Appartement,151,6,Pompe à chaleur
+F00066,69000,Lyon,Maison,40,1,Électrique
+F00067,59000,Lille,Maison,130,2,Pompe à chaleur
+F00068,35000,Rennes,Maison,98,2,Bois
+F00069,33000,Bordeaux,Maison,152,3,Gaz
+F00070,59000,Lille,Appartement,143,4,Pompe à chaleur
+F00071,75000,Paris,Studio,185,5,Électrique
+F00072,44000,Nantes,Studio,158,2,Bois
+F00073,59000,Lille,Appartement,grand,6,Pompe à chaleur
+F00074,35000,Rennes,Appartement,87,2,Bois
+F00075,35000,Rennes,Maison,94,3,Gaz
+F00076,06000,Nice,Appartement,88,5,Électrique
+F00077,31000,Toulouse,Maison,163,3,Pompe à chaleur
+F00078,06000,Nice,Studio,20,2,Électrique
+F00079,06000,Nice,Appartement,100,4,Bois
+F00080,69000,Lyon,Maison,159,4,Électrique
+F00081,59000,Lille,Maison,106,5,Bois
+F00082,33000,Bordeaux,Appartement,33,1,Électrique
+F00083,67000,Strasbourg,Maison,105,2,Gaz
+F00084,75000,Paris,Studio,46,4,Électrique
+F00085,06000,Nice,Appartement,180,5,Gaz
+F00086,69000,Lyon,Appartement,140,2,Électrique
+F00087,69000,Lyon,Studio,94,6,Électrique
+F00088,67000,,Studio,148,3,Électrique
+F00089,35000,Rennes,Studio,24,4,Bois
+F00090,59000,Lille,Maison,100,5,Pompe à chaleur
+F00091,31000,Toulouse,Studio,87,6,Pompe à chaleur
+F00092,69000,Lyon,Studio,146,1,Gaz
+F00093,59000,Lille,Studio,122,1,Gaz
+F00094,35000,Rennes,Appartement,132,3,Électrique
+F00095,31000,Toulouse,Appartement,79,5,Bois
+F00096,31000,Toulouse,Maison,106,4,Électrique
+F00097,38000,Grenoble,Studio,81,4,Bois
+F00098,33000,Bordeaux,Studio,156,4,Électrique
+F00099,35000,Rennes,Studio,119,4,Gaz
+F00100,35000,Rennes,Studio,81,6,Bois
+F00101,59000,Lille,Studio,118,4,Gaz
+F00102,38000,Grenoble,Studio,135,4,Pompe à chaleur
+F00103,33000,Bordeaux,Studio,61,4,Gaz
+F00104,69000,Lyon,Maison,165,5,Gaz
+F00105,06000,Nice,Maison,159,6,Bois
+F00106,38000,Grenoble,Maison,46,1,Gaz
+F00107,59000,Lille,Appartement,196,3,Pompe à chaleur
+F00108,44000,Nantes,Appartement,165,1,Gaz
+F00109,67000,Strasbourg,Maison,102,2,Bois
+F00110,44000,Nantes,Studio,187,2,Pompe à chaleur
+F00111,31000,Toulouse,Maison,137,5,Électrique
+F00112,38000,Grenoble,Studio,57,1,Pompe à chaleur
+F00113,35000,Rennes,Studio,144,2,Électrique
+F00114,38000,Grenoble,Maison,118,6,Électrique
+F00115,75000,Paris,Maison,139,6,Bois
+F00116,75000,Paris,Maison,193,4,Électrique
+F00117,33000,Bordeaux,Appartement,37,3,Gaz
+F00118,31000,Toulouse,Maison,145,2,Bois
+F00119,31000,Toulouse,Maison,185,3,Pompe à chaleur
+F00120,44000,Nantes,Studio,83,2,Bois
+F00121,38000,Grenoble,Maison,113,5,Gaz
+F00122,38000,Grenoble,Appartement,95,1,Pompe à chaleur
+F00123,38000,Grenoble,Appartement,48,2,Gaz
+F00124,35000,Rennes,Studio,125,4,Électrique
+F00125,59000,Lille,Studio,102,1,Gaz
+F00126,38000,Grenoble,Studio,121,5,Pompe à chaleur
+F00127,33000,Bordeaux,Maison,55,4,Gaz
+F00128,67000,Strasbourg,Studio,96,1,Gaz
+F00129,33000,Bordeaux,Studio,196,4,Pompe à chaleur
+F00130,75000,Paris,Studio,24,5,Électrique
+F00131,35000,Rennes,Studio,167,1,Électrique
+F00132,59000,Lille,Studio,128,1,Pompe à chaleur
+F00133,59000,Lille,Studio,65,4,Gaz
+F00134,33000,Bordeaux,Studio,49,5,Électrique
+F00135,44000,Nantes,Studio,168,6,Pompe à chaleur
+F00136,67000,Strasbourg,Maison,58,5,Pompe à chaleur
+F00137,06000,Nice,Maison,26,4,Électrique
+F00138,59000,Lille,Maison,174,3,Bois
+F00139,75000,Paris,Appartement,195,2,Gaz
+F00140,69000,Lyon,Studio,64,2,Gaz
+F00141,35000,Rennes,Appartement,152,4,Électrique
+F00142,31000,Toulouse,Studio,44,5,Bois
+F00143,44000,Nantes,Maison,101,5,Bois
+F00144,59000,Lille,Maison,190,5,Gaz
+F00145,31000,Toulouse,Maison,149,6,Gaz
+F00146,38000,Grenoble,Maison,78,1,Bois
+F00147,35000,Rennes,Appartement,51,1,Bois
+F00148,ABCDE,Paris,Studio,123,6,Pompe à chaleur
+F00149,31000,Toulouse,Maison,143,3,Pompe à chaleur
+F00150,59000,Lille,Appartement,grand,5,Gaz
+F00151,69000,Lyon,Maison,75,4,Bois
+F00152,31000,Toulouse,Studio,23,2,Électrique
+F00153,35000,Rennes,Studio,64,5,Bois
+F00154,35000,Rennes,Maison,170,5,Pompe à chaleur
+F00155,35000,Rennes,Studio,161,2,Gaz
+F00156,67000,Strasbourg,Appartement,114,3,Gaz
+F00157,67000,Strasbourg,Maison,192,4,Gaz
+F00158,69000,Lyon,Studio,178,2,Bois
+F00159,75000,Paris,Studio,130,3,Bois
+F00160,67000,Strasbourg,Maison,193,6,Bois
+F00161,06000,Nice,Maison,139,5,Gaz
+F00162,59000,Lille,Studio,181,2,Gaz
+F00163,59000,Lille,Appartement,28,5,Pompe à chaleur
+F00164,35000,Rennes,Appartement,130,5,Électrique
+F00165,69000,Lyon,Studio,121,1,Bois
+F00166,69000,Lyon,Appartement,142,6,Gaz
+F00167,31000,Toulouse,Studio,54,1,Électrique
+F00168,35000,Rennes,Studio,64,4,Gaz
+F00169,44000,Nantes,Maison,126,1,Bois
+F00170,59000,Lille,Studio,164,3,Bois
+F00171,67000,Strasbourg,Maison,89,6,Gaz
+F00172,44000,Nantes,Maison,159,6,Gaz
+F00173,35000,Rennes,Maison,50,1,Électrique
+F00174,33000,Bordeaux,Studio,grand,1,Gaz
+F00175,69000,Lyon,Maison,115,3,Électrique
+F00176,59000,Lille,Maison,182,3,Électrique
+F00177,33000,Bordeaux,Maison,196,2,Électrique
+F00178,38000,Grenoble,Studio,153,2,Gaz
+F00179,67000,Strasbourg,Studio,136,1,Pompe à chaleur
+F00180,75000,Paris,Studio,151,2,Pompe à chaleur
+F00181,59000,Lille,Appartement,181,5,Électrique
+F00182,38000,Grenoble,Maison,70,5,Bois
+F00183,38000,Grenoble,Appartement,31,6,Bois
+F00184,38000,Grenoble,Maison,102,2,Bois
+F00185,35000,Rennes,Appartement,96,5,Bois
+F00186,67000,Strasbourg,Maison,110,3,Bois
+F00187,38000,Grenoble,Appartement,109,1,Électrique
+F00188,69000,Lyon,Studio,140,6,Électrique
+F00189,69000,Lyon,Maison,68,2,Bois
+F00190,38000,Grenoble,Maison,65,3,Bois
+F00191,33000,Bordeaux,Studio,199,1,Pompe à chaleur
+F00192,35000,Rennes,Appartement,107,3,Gaz
+F00193,35000,Rennes,Appartement,78,1,Gaz
+F00194,31000,Toulouse,Appartement,73,3,Électrique
+F00195,59000,Lille,Studio,170,6,Bois
+F00196,35000,Rennes,Maison,100,4,Pompe à chaleur
+F00197,69000,Lyon,Maison,151,2,Électrique
+F00198,59000,Lille,Studio,115,3,Gaz
+F00199,38000,Grenoble,Maison,29,6,Bois
+F00200,59000,Lille,Maison,87,6,Pompe à chaleur
+F00201,38000,Grenoble,Appartement,138,6,Gaz
+F00202,06000,Nice,Appartement,116,1,Électrique
+F00203,44000,Nantes,Maison,100,4,Électrique
+F00204,31000,Toulouse,Maison,84,1,Pompe à chaleur
+F00205,44000,,Studio,129,3,Bois
+F00206,33000,Bordeaux,Appartement,115,3,Électrique
+F00207,44000,Nantes,Maison,111,1,Électrique
+F00208,44000,Nantes,Maison,100,2,Bois
+F00209,67000,Strasbourg,Studio,88,5,Gaz
+F00210,06000,Nice,Studio,123,5,Bois
+F00211,75000,Paris,Maison,182,2,Pompe à chaleur
+F00212,67000,Strasbourg,Studio,59,1,Bois
+F00213,75000,Paris,Maison,129,2,Gaz
+F00214,38000,Grenoble,Studio,178,2,Gaz
+F00215,33000,Bordeaux,Studio,55,2,Gaz
+F00216,69000,Lyon,Studio,106,5,Gaz
+F00217,59000,Lille,Appartement,60,3,Électrique
+F00218,75000,Paris,Appartement,123,4,Pompe à chaleur
+F00219,06000,Nice,Appartement,90,1,Électrique
+F00220,33000,,Appartement,33,2,Gaz
+F00221,75000,Paris,Appartement,158,6,Bois
+F00222,33000,Bordeaux,Maison,128,6,Bois
+F00223,59000,Lille,Maison,180,5,Bois
+F00224,33000,Bordeaux,Studio,98,4,Gaz
+F00225,44000,Nantes,Maison,139,3,Pompe à chaleur
+F00226,38000,Grenoble,Studio,125,1,Gaz
+F00227,69000,Lyon,Maison,91,5,Pompe à chaleur
+F00228,35000,Rennes,Studio,46,5,Bois
+F00229,69000,Lyon,Appartement,132,5,Pompe à chaleur
+F00230,ABCDE,Lille,Appartement,165,3,Gaz
+F00231,75000,Paris,Maison,51,1,Pompe à chaleur
+F00232,33000,Bordeaux,Appartement,139,5,Électrique
+F00233,44000,Nantes,Studio,27,5,Bois
+F00234,31000,Toulouse,Appartement,40,1,Gaz
+F00235,38000,Grenoble,Maison,156,1,Électrique
+F00236,06000,Nice,Maison,77,5,Gaz
+F00237,33000,Bordeaux,Maison,175,6,Électrique
+F00238,69000,Lyon,Studio,116,1,Électrique
+F00239,06000,Nice,Appartement,40,2,Pompe à chaleur
+F00240,69000,Lyon,Maison,121,3,Électrique
+F00241,44000,Nantes,Maison,117,3,Gaz
+F00242,75000,Paris,Appartement,181,3,Bois
+F00243,59000,Lille,Appartement,123,5,Gaz
+F00244,33000,Bordeaux,Maison,52,2,Pompe à chaleur
+F00245,75000,Paris,Appartement,30,2,Bois
+F00246,35000,Rennes,Studio,200,6,Électrique
+F00247,59000,Lille,Studio,168,5,Bois
+F00248,67000,Strasbourg,Studio,55,5,Électrique
+F00249,75000,Paris,Maison,168,1,Bois
+F00250,33000,Bordeaux,Studio,181,4,Électrique
+F00251,67000,Strasbourg,Studio,128,3,Gaz
+F00252,06000,Nice,Maison,200,1,Électrique
+F00253,35000,Rennes,Studio,147,2,Pompe à chaleur
+F00254,75000,Paris,Studio,40,4,Électrique
+F00255,33000,Bordeaux,Studio,153,4,Bois
+F00256,67000,Strasbourg,Maison,87,3,Électrique
+F00257,67000,Strasbourg,Maison,97,4,Bois
+F00258,59000,Lille,Maison,146,2,Gaz
+F00259,69000,Lyon,Appartement,166,4,Gaz
+F00260,75000,Paris,Appartement,133,4,Bois
+F00261,35000,Rennes,Studio,65,2,Électrique
+F00262,35000,Rennes,Studio,79,5,Gaz
+F00263,31000,Toulouse,Maison,40,1,Électrique
+F00264,59000,Lille,Studio,26,2,Bois
+F00265,35000,Rennes,Maison,126,1,Électrique
+F00266,59000,Lille,Appartement,145,6,Électrique
+F00267,06000,Nice,Studio,197,1,Bois
+F00268,35000,Rennes,Studio,183,5,Électrique
+F00269,06000,Nice,Studio,59,5,Bois
+F00270,06000,,Appartement,195,4,Gaz
+F00271,38000,Grenoble,Maison,27,3,Bois
+F00272,06000,Nice,Studio,188,2,Gaz
+F00273,44000,Nantes,Maison,48,5,Bois
+F00274,69000,Lyon,Appartement,139,6,Gaz
+F00275,31000,Toulouse,Studio,197,6,Bois
+F00276,67000,Strasbourg,Maison,43,6,Gaz
+F00277,75000,Paris,Studio,103,4,Gaz
+F00278,06000,Nice,Maison,33,5,Électrique
+F00279,75000,Paris,Maison,52,6,Électrique
+F00280,69000,Lyon,Maison,182,4,Gaz
+F00281,44000,Nantes,Maison,168,1,Électrique
+F00282,44000,Nantes,Maison,84,4,Bois
+F00283,31000,Toulouse,Maison,71,6,Gaz
+F00284,06000,Nice,Appartement,38,4,Bois
+F00285,31000,Toulouse,Maison,174,2,Électrique
+F00286,75000,Paris,Maison,177,4,Bois
+F00287,38000,Grenoble,Studio,145,4,Pompe à chaleur
+F00288,99999,Rennes,Appartement,28,1,Gaz
+F00289,67000,Strasbourg,Appartement,200,2,Pompe à chaleur
+F00290,06000,Nice,Studio,187,1,Gaz
+F00291,59000,Lille,Studio,102,3,Bois
+F00292,67000,Strasbourg,Appartement,68,3,Électrique
+F00293,38000,Grenoble,Maison,137,4,Gaz
+F00294,00000,Bordeaux,Studio,80,4,Gaz
+F00295,31000,Toulouse,Appartement,172,4,Électrique
+F00296,44000,Nantes,Maison,31,4,Électrique
+F00297,35000,Rennes,Appartement,50,6,Pompe à chaleur
+F00298,33000,Bordeaux,Studio,198,5,Pompe à chaleur
+F00299,06000,Nice,Maison,168,1,Bois
+F00300,67000,Strasbourg,Studio,grand,2,Pompe à chaleur
+F00301,59000,Lille,Studio,130,1,Pompe à chaleur
+F00302,69000,Lyon,Appartement,37,3,Pompe à chaleur
+F00303,69000,Lyon,Studio,36,1,Bois
+F00304,44000,Nantes,Appartement,80,6,Gaz
+F00305,69000,Lyon,Appartement,177,4,Gaz
+F00306,59000,Lille,Appartement,124,1,Gaz
+F00307,35000,Rennes,Appartement,110,3,Gaz
+F00308,33000,Bordeaux,Maison,194,4,Bois
+F00309,59000,Lille,Studio,197,1,Électrique
+F00310,44000,Nantes,Appartement,20,6,Électrique
+F00311,33000,Bordeaux,Maison,154,3,Gaz
+F00312,75000,Paris,Studio,90,4,Électrique
+F00313,33000,Bordeaux,Appartement,86,1,Gaz
+F00314,31000,Toulouse,Appartement,85,1,Bois
+F00315,67000,Strasbourg,Studio,93,2,Pompe à chaleur
+F00316,31000,Toulouse,Studio,78,4,Gaz
+F00317,31000,Toulouse,Maison,177,4,Pompe à chaleur
+F00318,69000,Lyon,Studio,47,1,Gaz
+F00319,67000,Strasbourg,Studio,142,2,Gaz
+F00320,59000,Lille,Maison,24,6,Pompe à chaleur
+F00321,75000,Paris,Appartement,52,3,Pompe à chaleur
+F00322,38000,Grenoble,Appartement,161,2,Gaz
+F00323,67000,Strasbourg,Maison,93,5,Gaz
+F00324,38000,Grenoble,Maison,183,3,Gaz
+F00325,59000,Lille,Appartement,193,2,Électrique
+F00326,67000,Strasbourg,Studio,74,4,Bois
+F00327,44000,Nantes,Appartement,191,1,Pompe à chaleur
+F00328,59000,Lille,Appartement,129,6,Bois
+F00329,59000,Lille,Studio,171,4,Électrique
+F00330,31000,Toulouse,Appartement,92,1,Gaz
+F00331,69000,Lyon,Maison,197,1,Électrique
+F00332,67000,Strasbourg,Studio,108,2,Gaz
+F00333,38000,Grenoble,Studio,104,2,Gaz
+F00334,75000,Paris,Studio,27,4,Gaz
+F00335,75000,Paris,Appartement,39,6,Électrique
+F00336,75000,Paris,Appartement,grand,2,Gaz
+F00337,59000,Lille,Maison,31,3,Gaz
+F00338,38000,Grenoble,Appartement,54,4,Pompe à chaleur
+F00339,59000,Lille,Maison,99,4,Électrique
+F00340,75000,Paris,Appartement,117,6,Pompe à chaleur
+F00341,67000,Strasbourg,Studio,127,6,Électrique
+F00342,38000,Grenoble,Studio,56,1,Gaz
+F00343,59000,Lille,Studio,118,2,Électrique
+F00344,38000,Grenoble,Maison,179,5,Électrique
+F00345,06000,Nice,Maison,49,3,Électrique
+F00346,69000,,Studio,58,4,Bois
+F00347,31000,Toulouse,Appartement,158,2,Pompe à chaleur
+F00348,06000,Nice,Studio,86,6,Électrique
+F00349,33000,Bordeaux,Studio,134,6,Pompe à chaleur
+F00350,35000,Rennes,Appartement,33,3,Pompe à chaleur
+F00351,31000,Toulouse,Appartement,172,4,Électrique
+F00352,35000,Rennes,Appartement,192,5,Bois
+F00353,44000,Nantes,Maison,76,5,Gaz
+F00354,35000,Rennes,Maison,61,5,Électrique
+F00355,59000,Lille,Studio,123,3,Électrique
+F00356,69000,Lyon,Maison,48,4,Bois
+F00357,06000,Nice,Studio,78,4,Bois
+F00358,31000,Toulouse,Maison,85,1,Pompe à chaleur
+F00359,69000,Lyon,Appartement,22,4,Gaz
+F00360,59000,Lille,Appartement,174,5,Bois
+F00361,44000,Nantes,Maison,97,4,Bois
+F00362,06000,Nice,Maison,74,2,Bois
+F00363,44000,Nantes,Appartement,138,3,Électrique
+F00364,33000,Bordeaux,Appartement,32,3,Électrique
+F00365,75000,Paris,Maison,105,4,Pompe à chaleur
+F00366,06000,Nice,Appartement,40,6,Gaz
+F00367,33000,Bordeaux,Appartement,132,1,Gaz
+F00368,35000,Rennes,Studio,196,2,Électrique
+F00369,59000,Lille,Maison,145,4,Électrique
+F00370,33000,Bordeaux,Appartement,122,6,Électrique
+F00371,59000,Lille,Appartement,105,1,Électrique
+F00372,38000,Grenoble,Maison,177,3,Électrique
+F00373,67000,Strasbourg,Appartement,80,5,Électrique
+F00374,44000,Nantes,Appartement,166,2,Bois
+F00375,31000,Toulouse,Appartement,158,1,Gaz
+F00376,33000,Bordeaux,Maison,76,2,Pompe à chaleur
+F00377,06000,Nice,Appartement,25,1,Pompe à chaleur
+F00378,38000,Grenoble,Maison,90,6,Bois
+F00379,31000,Toulouse,Maison,168,3,Pompe à chaleur
+F00380,38000,Grenoble,Appartement,178,2,Pompe à chaleur
+F00381,38000,Grenoble,Appartement,grand,2,Gaz
+F00382,67000,Strasbourg,Maison,40,2,Bois
+F00383,06000,Nice,Appartement,163,1,Bois
+F00384,35000,Rennes,Maison,186,1,Pompe à chaleur
+F00385,38000,Grenoble,Appartement,33,3,Électrique
+F00386,38000,Grenoble,Maison,38,6,Gaz
+F00387,75000,Paris,Appartement,134,5,Électrique
+F00388,67000,Strasbourg,Appartement,197,3,Bois
+F00389,75000,Paris,Studio,165,1,Pompe à chaleur
+F00390,06000,Nice,Appartement,140,4,Pompe à chaleur
+F00391,06000,Nice,Maison,114,5,Gaz
+F00392,67000,Strasbourg,Studio,194,5,Bois
+F00393,67000,Strasbourg,Maison,33,5,Bois
+F00394,59000,Lille,Appartement,182,2,Gaz
+F00395,31000,Toulouse,Appartement,192,2,Gaz
+F00396,33000,Bordeaux,Appartement,69,6,Électrique
+F00397,69000,Lyon,Maison,55,2,Gaz
+F00398,69000,Lyon,Studio,134,4,Gaz
+F00399,06000,Nice,Maison,52,3,Pompe à chaleur
+F00400,67000,Strasbourg,Maison,194,2,Électrique
+F00401,38000,Grenoble,Appartement,37,4,Bois
+F00402,38000,Grenoble,Appartement,108,3,Gaz
+F00403,33000,Bordeaux,Appartement,20,3,Pompe à chaleur
+F00404,44000,Nantes,Maison,182,6,Électrique
+F00405,33000,Bordeaux,Appartement,115,6,Électrique
+F00406,35000,Rennes,Maison,94,1,Bois
+F00407,44000,Nantes,Studio,41,4,Électrique
+F00408,67000,Strasbourg,Appartement,grand,4,Gaz
+F00409,67000,Strasbourg,Appartement,89,2,Gaz
+F00410,75000,,Maison,68,4,Pompe à chaleur
+F00411,69000,Lyon,Studio,99,3,Électrique
+F00412,59000,Lille,Appartement,175,1,Bois
+F00413,59000,Lille,Appartement,145,3,Électrique
+F00414,33000,,Studio,143,4,Pompe à chaleur
+F00415,38000,Grenoble,Appartement,32,5,Pompe à chaleur
+F00416,69000,Lyon,Appartement,115,3,Électrique
+F00417,69000,Lyon,Appartement,119,1,Gaz
+F00418,69000,Lyon,Maison,151,6,Bois
+F00419,06000,Nice,Studio,185,1,Pompe à chaleur
+F00420,59000,Lille,Appartement,28,2,Gaz
+F00421,69000,Lyon,Studio,166,3,Pompe à chaleur
+F00422,31000,Toulouse,Appartement,170,4,Pompe à chaleur
+F00423,35000,Rennes,Studio,102,5,Électrique
+F00424,59000,Lille,Appartement,68,6,Gaz
+F00425,33000,Bordeaux,Maison,127,1,Bois
+F00426,35000,Rennes,Maison,191,4,Bois
+F00427,75000,Paris,Appartement,109,4,Électrique
+F00428,31000,Toulouse,Maison,125,4,Bois
+F00429,69000,Lyon,Appartement,65,2,Bois
+F00430,44000,Nantes,Studio,28,1,Gaz
+F00431,35000,,Studio,96,1,Pompe à chaleur
+F00432,44000,Nantes,Appartement,69,5,Bois
+F00433,69000,Lyon,Studio,118,5,Électrique
+F00434,31000,Toulouse,Appartement,117,1,Bois
+F00435,69000,Lyon,Appartement,53,4,Gaz
+F00436,33000,Bordeaux,Appartement,110,5,Électrique
+F00437,31000,Toulouse,Maison,141,3,Bois
+F00438,38000,Grenoble,Appartement,156,4,Bois
+F00439,67000,Strasbourg,Maison,83,3,Bois
+F00440,44000,Nantes,Studio,20,4,Électrique
+F00441,67000,Strasbourg,Maison,106,1,Gaz
+F00442,06000,Nice,Studio,101,1,Pompe à chaleur
+F00443,67000,Strasbourg,Maison,191,1,Bois
+F00444,ABCDE,Nantes,Studio,32,4,Électrique
+F00445,59000,Lille,Maison,81,1,Électrique
+F00446,06000,Nice,Appartement,197,6,Électrique
+F00447,44000,Nantes,Studio,92,5,Électrique
+F00448,38000,Grenoble,Maison,147,6,Pompe à chaleur
+F00449,75000,Paris,Studio,134,1,Gaz
+F00450,31000,Toulouse,Appartement,198,3,Électrique
+F00451,69000,Lyon,Studio,51,2,Pompe à chaleur
+F00452,33000,Bordeaux,Maison,157,6,Bois
+F00453,44000,Nantes,Appartement,92,4,Gaz
+F00454,59000,Lille,Maison,138,3,Gaz
+F00455,38000,Grenoble,Appartement,74,4,Gaz
+F00456,35000,Rennes,Appartement,58,2,Électrique
+F00457,44000,Nantes,Maison,190,1,Bois
+F00458,38000,Grenoble,Appartement,121,4,Électrique
+F00459,59000,Lille,Appartement,29,4,Bois
+F00460,67000,Strasbourg,Maison,185,5,Bois
+F00461,69000,Lyon,Maison,34,2,Bois
+F00462,06000,Nice,Maison,118,2,Bois
+F00463,33000,Bordeaux,Studio,187,2,Bois
+F00464,69000,Lyon,Appartement,135,2,Gaz
+F00465,06000,Nice,Appartement,135,2,Électrique
+F00466,33000,Bordeaux,Maison,128,6,Électrique
+F00467,06000,Nice,Maison,39,1,Électrique
+F00468,67000,Strasbourg,Maison,29,1,Bois
+F00469,67000,Strasbourg,Maison,138,4,Bois
+F00470,06000,Nice,Maison,111,6,Électrique
+F00471,38000,Grenoble,Maison,150,2,Gaz
+F00472,44000,Nantes,Appartement,148,3,Bois
+F00473,75000,Paris,Studio,168,2,Pompe à chaleur
+F00474,75000,Paris,Studio,194,3,Pompe à chaleur
+F00475,38000,Grenoble,Studio,152,2,Gaz
+F00476,38000,Grenoble,Maison,82,6,Gaz
+F00477,06000,Nice,Appartement,165,2,Bois
+F00478,59000,Lille,Maison,52,5,Gaz
+F00479,59000,Lille,Maison,64,1,Gaz
+F00480,31000,Toulouse,Maison,165,5,Électrique
+F00481,69000,Lyon,Appartement,112,5,Bois
+F00482,06000,Nice,Maison,104,5,Gaz
+F00483,75000,Paris,Studio,67,1,Bois
+F00484,33000,Bordeaux,Appartement,133,1,Pompe à chaleur
+F00485,69000,Lyon,Maison,75,6,Électrique
+F00486,69000,Lyon,Studio,46,4,Gaz
+F00487,44000,Nantes,Studio,67,5,Gaz
+F00488,33000,Bordeaux,Maison,76,5,Gaz
+F00489,31000,Toulouse,Maison,84,1,Gaz
+F00490,75000,Paris,Appartement,130,4,Bois
+F00491,67000,Strasbourg,Appartement,95,1,Électrique
+F00492,31000,Toulouse,Maison,97,6,Bois
+F00493,31000,Toulouse,Maison,167,1,Bois
+F00494,69000,Lyon,Maison,86,2,Électrique
+F00495,06000,Nice,Studio,59,5,Gaz
+F00496,35000,Rennes,Studio,31,6,Bois
+F00497,75000,Paris,Appartement,55,1,Gaz
+F00498,67000,Strasbourg,Studio,140,6,Bois
+F00499,38000,Grenoble,Studio,26,5,Électrique
+F00500,69000,Lyon,Studio,141,6,Bois

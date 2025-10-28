@@ -1,0 +1,3502 @@
+[
+  {
+    "id_appareil": "A00453",
+    "horodatage": "2025-10-10T17:34:41.963214",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00099",
+    "horodatage": "2025-10-12T16:34:41.963241",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00162",
+    "horodatage": "2025-10-15T22:34:41.963250",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00232",
+    "horodatage": "2025-10-25T16:34:41.963256",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00259",
+    "horodatage": "2025-10-12T14:34:41.963262",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00146",
+    "horodatage": "2025-10-11T19:34:41.963268",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00247",
+    "horodatage": "2025-10-11T22:34:41.963273",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00307",
+    "horodatage": "2025-10-11T03:34:41.963279",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00210",
+    "horodatage": "2025-10-13T21:34:41.963285",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00300",
+    "horodatage": "2025-10-17T22:34:41.963290",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00344",
+    "horodatage": "2025-10-10T05:34:41.963296",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00405",
+    "horodatage": "2025-10-07T20:34:41.963301",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00279",
+    "horodatage": "2025-10-14T02:34:41.963307",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00432",
+    "horodatage": "2025-10-08T19:34:41.963313",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00215",
+    "horodatage": "",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00281",
+    "horodatage": "2025-10-23T10:34:42.019393",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00421",
+    "horodatage": "2025-10-22T19:34:42.019430",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00060",
+    "horodatage": "2025-10-22T21:34:42.019439",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00439",
+    "horodatage": "2025-10-13T15:34:42.019446",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00448",
+    "horodatage": "2025-10-19T19:34:42.019452",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00004",
+    "horodatage": "2025-10-25T20:34:42.019466",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00221",
+    "horodatage": "2025-10-21T07:34:42.019472",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00219",
+    "horodatage": "2025-10-14T03:34:42.019478",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00057",
+    "horodatage": "2025-10-11T01:34:42.019485",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00240",
+    "horodatage": "2025-10-11T23:34:42.019491",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00325",
+    "horodatage": "2025-10-18T17:34:42.019498",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Critique+++"
+  },
+  {
+    "id_appareil": "A00197",
+    "horodatage": "2025-10-25T08:34:42.019505",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00152",
+    "horodatage": "2025-10-21T22:34:42.019510",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00292",
+    "horodatage": "2025-10-09T07:34:42.019517",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00185",
+    "horodatage": "2025-10-18T01:34:42.019523",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Critique+++"
+  },
+  {
+    "id_appareil": "A00039",
+    "horodatage": "2025-10-17T13:34:42.019529",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00030",
+    "horodatage": "2025-10-16T18:34:42.019535",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00039",
+    "horodatage": "2025-10-09T07:34:42.019541",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00177",
+    "horodatage": "2025-10-19T20:34:42.019548",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00366",
+    "horodatage": "2025-10-18T13:34:42.019554",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Critique+++"
+  },
+  {
+    "id_appareil": "A00050",
+    "horodatage": "2025-10-27T04:34:42.019561",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00164",
+    "horodatage": "2025-10-09T11:34:42.019567",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00210",
+    "horodatage": "2025-10-23T18:34:42.019573",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00408",
+    "horodatage": "2025-10-24T14:34:42.019579",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00259",
+    "horodatage": "2025-10-07T22:34:42.019585",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00422",
+    "horodatage": "2025-10-16T18:34:42.019591",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00010",
+    "horodatage": "2025-10-21T13:34:42.019597",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00127",
+    "horodatage": "2025-10-08T00:34:42.019603",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00414",
+    "horodatage": "2025-10-18T02:34:42.019609",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00303",
+    "horodatage": "2025-10-27T18:34:42.019615",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00429",
+    "horodatage": "2025-10-22T09:34:42.019621",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00483",
+    "horodatage": "",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00183",
+    "horodatage": "2025-10-20T17:34:42.019632",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00282",
+    "horodatage": "2025-10-14T03:34:42.019638",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00027",
+    "horodatage": "2025-10-25T07:34:42.019643",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00459",
+    "horodatage": "2025-10-09T07:34:42.019649",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00375",
+    "horodatage": "2025-10-12T12:34:42.019655",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00467",
+    "horodatage": "2025-10-23T17:34:42.019662",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00421",
+    "horodatage": "2025-10-15T14:34:42.019669",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00384",
+    "horodatage": "2025-10-13T16:34:42.019675",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00334",
+    "horodatage": "2025-10-22T17:34:42.019681",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00262",
+    "horodatage": "2025-10-10T01:34:42.019687",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00116",
+    "horodatage": "2025-10-27T19:34:42.019693",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00112",
+    "horodatage": "2025-10-22T09:34:42.019698",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00494",
+    "horodatage": "2025-10-16T10:34:42.019704",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00426",
+    "horodatage": "2025-10-25T19:34:42.019710",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00397",
+    "horodatage": "2025-10-27T18:34:42.019716",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00114",
+    "horodatage": "2025-10-10T04:34:42.019721",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00421",
+    "horodatage": "2025-10-13T15:34:42.019727",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00415",
+    "horodatage": "2025-10-19T07:34:42.019733",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00067",
+    "horodatage": "2025-10-17T17:34:42.019740",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00299",
+    "horodatage": "2025-10-15T19:34:42.019746",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00162",
+    "horodatage": "2025-10-10T11:34:42.019751",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00412",
+    "horodatage": "2025-10-10T14:34:42.019757",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00120",
+    "horodatage": "2025-10-08T08:34:42.019762",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00429",
+    "horodatage": "2025-10-18T09:34:42.019768",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00143",
+    "horodatage": "2025-10-10T04:34:42.019774",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00459",
+    "horodatage": "2025-10-21T04:34:42.019780",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00126",
+    "horodatage": "2025-10-12T05:34:42.019786",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00241",
+    "horodatage": "2025-10-18T22:34:42.019791",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00209",
+    "horodatage": "2025-10-20T12:34:42.019797",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00103",
+    "horodatage": "2025-10-26T07:34:42.019803",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00399",
+    "horodatage": "2025-10-19T11:34:42.019817",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00079",
+    "horodatage": "2025-10-20T11:34:42.019822",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00367",
+    "horodatage": "2025-10-23T14:34:42.019828",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00275",
+    "horodatage": "2025-10-25T07:34:42.019834",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00363",
+    "horodatage": "2025-10-27T11:34:42.019840",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00308",
+    "horodatage": "2025-10-08T09:34:42.019846",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00198",
+    "horodatage": "2025-10-16T04:34:42.019852",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00223",
+    "horodatage": "2025-10-18T12:34:42.019859",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00057",
+    "horodatage": "2025-10-16T15:34:42.019865",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00439",
+    "horodatage": "2025-10-18T21:34:42.019871",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00109",
+    "horodatage": "2025-10-13T18:34:42.019877",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00179",
+    "horodatage": "2025-10-26T17:34:42.019883",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00212",
+    "horodatage": "2025-10-19T02:34:42.019889",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00248",
+    "horodatage": "2025-10-26T14:34:42.019895",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00327",
+    "horodatage": "2025-10-08T20:34:42.019900",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00475",
+    "horodatage": "2025-10-12T06:34:42.019906",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00113",
+    "horodatage": "2025-10-21T19:34:42.019912",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00077",
+    "horodatage": "2025-10-16T20:34:42.019918",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00038",
+    "horodatage": "2025-10-20T20:34:42.019924",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00416",
+    "horodatage": "2025-10-18T10:34:42.019930",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00406",
+    "horodatage": "2025-10-28T11:34:42.019936",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00198",
+    "horodatage": "2025-10-13T04:34:42.019941",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00166",
+    "horodatage": "2025-10-25T22:34:42.019947",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00499",
+    "horodatage": "2025-10-16T12:34:42.019953",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00109",
+    "horodatage": "2025-10-17T03:34:42.019959",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00473",
+    "horodatage": "2025-10-24T04:34:42.019965",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00191",
+    "horodatage": "2025-10-20T00:34:42.019970",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00402",
+    "horodatage": "2025-10-15T14:34:42.019976",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00310",
+    "horodatage": "2025-10-28T10:34:42.019982",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00042",
+    "horodatage": "2025-10-28T03:34:42.019987",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00083",
+    "horodatage": "2025-10-27T18:34:42.019992",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00179",
+    "horodatage": "2025-10-17T11:34:42.019998",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00047",
+    "horodatage": "2025-10-25T06:34:42.020006",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00271",
+    "horodatage": "2025-10-19T17:34:42.020012",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00365",
+    "horodatage": "2025-10-14T07:34:42.020017",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00027",
+    "horodatage": "2025-10-21T02:34:42.020023",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00486",
+    "horodatage": "2025-10-16T09:34:42.020028",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00034",
+    "horodatage": "2025-10-14T19:34:42.020035",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00378",
+    "horodatage": "2025-10-16T22:34:42.020041",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00243",
+    "horodatage": "",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00149",
+    "horodatage": "2025-10-16T14:34:42.020054",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00444",
+    "horodatage": "2025-10-23T04:34:42.020060",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00198",
+    "horodatage": "2025-10-16T09:34:42.020066",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00205",
+    "horodatage": "2025-10-10T04:34:42.020072",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00237",
+    "horodatage": "2025-10-09T13:34:42.020078",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00185",
+    "horodatage": "2025-10-22T16:34:42.020084",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00013",
+    "horodatage": "2025-10-21T04:34:42.020090",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00274",
+    "horodatage": "2025-10-11T15:34:42.020095",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00175",
+    "horodatage": "2025-10-17T02:34:42.020101",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00325",
+    "horodatage": "2025-10-13T16:34:42.020107",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00074",
+    "horodatage": "2025-10-27T05:34:42.020112",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00049",
+    "horodatage": "2025-10-27T14:34:42.020118",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00093",
+    "horodatage": "2025-10-23T07:34:42.020124",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00324",
+    "horodatage": "2025-10-15T19:34:42.020130",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00072",
+    "horodatage": "2025-10-28T13:34:42.020135",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00229",
+    "horodatage": "2025-10-09T09:34:42.020141",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00173",
+    "horodatage": "2025-10-23T07:34:42.020147",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00201",
+    "horodatage": "2025-10-28T12:34:42.020152",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00220",
+    "horodatage": "2025-10-14T00:34:42.020158",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00049",
+    "horodatage": "2025-10-15T20:34:42.020164",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00181",
+    "horodatage": "2025-10-12T21:34:42.020169",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00002",
+    "horodatage": "2025-10-14T02:34:42.020175",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00211",
+    "horodatage": "2025-10-28T12:34:42.020181",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00349",
+    "horodatage": "2025-10-07T21:34:42.020186",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00146",
+    "horodatage": "2025-10-10T23:34:42.020192",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00166",
+    "horodatage": "2025-10-14T00:34:42.020197",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00362",
+    "horodatage": "2025-10-22T00:34:42.020203",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00240",
+    "horodatage": "2025-10-14T00:34:42.020209",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00055",
+    "horodatage": "2025-10-19T09:34:42.020214",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00229",
+    "horodatage": "2025-10-18T20:34:42.020220",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00247",
+    "horodatage": "",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00277",
+    "horodatage": "2025-10-26T17:34:42.020232",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00023",
+    "horodatage": "2025-10-24T12:34:42.020239",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00495",
+    "horodatage": "2025-10-16T17:34:42.020244",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00456",
+    "horodatage": "2025-10-08T14:34:42.020250",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00282",
+    "horodatage": "2025-10-08T19:34:42.020256",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00024",
+    "horodatage": "2025-10-18T22:34:42.020262",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00103",
+    "horodatage": "2025-10-18T00:34:42.020267",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00186",
+    "horodatage": "2025-10-17T15:34:42.020273",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00266",
+    "horodatage": "2025-10-12T17:34:42.020279",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00011",
+    "horodatage": "2025-10-12T08:34:42.020285",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00001",
+    "horodatage": "2025-10-20T22:34:42.020290",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00062",
+    "horodatage": "2025-10-08T06:34:42.020296",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00473",
+    "horodatage": "2025-10-22T02:34:42.020302",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00242",
+    "horodatage": "2025-10-12T16:34:42.020307",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Critique+++"
+  },
+  {
+    "id_appareil": "A00270",
+    "horodatage": "2025-10-24T13:34:42.020313",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00181",
+    "horodatage": "2025-10-28T03:34:42.020319",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00322",
+    "horodatage": "2025-10-24T18:34:42.020324",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00194",
+    "horodatage": "",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00314",
+    "horodatage": "2025-10-15T05:34:42.020336",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00140",
+    "horodatage": "2025-10-27T15:34:42.020342",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00004",
+    "horodatage": "2025-10-12T03:34:42.020347",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00137",
+    "horodatage": "2025-10-09T01:34:42.020352",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00284",
+    "horodatage": "2025-10-22T17:34:42.020358",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00107",
+    "horodatage": "2025-10-15T22:34:42.020364",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00255",
+    "horodatage": "2025-10-28T12:34:42.020370",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00367",
+    "horodatage": "2025-10-22T12:34:42.020376",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00205",
+    "horodatage": "2025-10-24T00:34:42.020382",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00296",
+    "horodatage": "2025-10-07T21:34:42.020387",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00484",
+    "horodatage": "2025-10-16T07:34:42.020393",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00422",
+    "horodatage": "2025-10-16T00:34:42.020399",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00430",
+    "horodatage": "2025-10-09T22:34:42.020404",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00290",
+    "horodatage": "2025-10-10T08:34:42.020410",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00013",
+    "horodatage": "2025-10-26T19:34:42.020416",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00072",
+    "horodatage": "2025-10-14T20:34:42.020421",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00461",
+    "horodatage": "2025-10-18T08:34:42.020427",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00389",
+    "horodatage": "2025-10-25T07:34:42.020432",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00127",
+    "horodatage": "2025-10-14T20:34:42.020438",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00419",
+    "horodatage": "2025-10-17T22:34:42.020443",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00401",
+    "horodatage": "2025-10-13T04:34:42.020449",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00368",
+    "horodatage": "2025-10-10T07:34:42.020455",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00269",
+    "horodatage": "2025-10-25T00:34:42.020460",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Critique+++"
+  },
+  {
+    "id_appareil": "A00398",
+    "horodatage": "2025-10-09T07:34:42.020466",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00097",
+    "horodatage": "2025-10-26T04:34:42.020472",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00178",
+    "horodatage": "2025-10-22T00:34:42.020477",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00249",
+    "horodatage": "2025-10-19T20:34:42.020483",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00140",
+    "horodatage": "2025-10-22T06:34:42.020488",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00099",
+    "horodatage": "2025-10-26T07:34:42.020494",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00085",
+    "horodatage": "2025-10-15T13:34:42.020499",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00057",
+    "horodatage": "2025-10-22T11:34:42.020505",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00272",
+    "horodatage": "2025-10-20T04:34:42.020510",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00214",
+    "horodatage": "2025-10-24T22:34:42.020516",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00354",
+    "horodatage": "2025-10-28T14:34:42.020521",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00004",
+    "horodatage": "2025-10-20T21:34:42.020527",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00412",
+    "horodatage": "2025-10-28T05:34:42.020533",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00305",
+    "horodatage": "2025-10-27T00:34:42.020539",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00205",
+    "horodatage": "2025-10-11T16:34:42.020546",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00007",
+    "horodatage": "2025-10-20T02:34:42.020552",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00487",
+    "horodatage": "2025-10-22T23:34:42.020558",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00029",
+    "horodatage": "2025-10-12T14:34:42.020564",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00387",
+    "horodatage": "2025-10-16T08:34:42.020570",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00090",
+    "horodatage": "2025-10-11T13:34:42.020575",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00423",
+    "horodatage": "2025-10-20T00:34:42.020581",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00267",
+    "horodatage": "2025-10-24T15:34:42.020586",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00369",
+    "horodatage": "2025-10-08T03:34:42.020592",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00189",
+    "horodatage": "2025-10-09T16:34:42.020598",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00483",
+    "horodatage": "2025-10-24T23:34:42.020604",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00043",
+    "horodatage": "2025-10-16T22:34:42.020610",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00236",
+    "horodatage": "2025-10-21T23:34:42.020615",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00131",
+    "horodatage": "2025-10-24T04:34:42.020621",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00220",
+    "horodatage": "2025-10-20T01:34:42.020626",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00304",
+    "horodatage": "",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00451",
+    "horodatage": "2025-10-10T03:34:42.020638",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00046",
+    "horodatage": "2025-10-15T00:34:42.020644",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00471",
+    "horodatage": "2025-10-27T16:34:42.020649",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00482",
+    "horodatage": "",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00020",
+    "horodatage": "2025-10-10T07:34:42.020661",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Critique+++"
+  },
+  {
+    "id_appareil": "A00194",
+    "horodatage": "2025-10-20T07:34:42.020668",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00229",
+    "horodatage": "2025-10-10T04:34:42.020673",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00469",
+    "horodatage": "2025-10-09T17:34:42.020679",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00389",
+    "horodatage": "2025-10-26T01:34:42.020685",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00148",
+    "horodatage": "2025-10-23T20:34:42.020690",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00449",
+    "horodatage": "2025-10-22T18:34:42.020696",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00370",
+    "horodatage": "2025-10-12T20:34:42.020702",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00356",
+    "horodatage": "2025-10-23T23:34:42.020708",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00344",
+    "horodatage": "2025-10-13T02:34:42.020713",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00451",
+    "horodatage": "2025-10-09T17:34:42.020720",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00233",
+    "horodatage": "2025-10-23T13:34:42.020725",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00364",
+    "horodatage": "2025-10-13T04:34:42.020731",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00098",
+    "horodatage": "2025-10-19T00:34:42.020737",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00326",
+    "horodatage": "2025-10-21T12:34:42.020742",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00289",
+    "horodatage": "2025-10-25T19:34:42.020748",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00405",
+    "horodatage": "2025-10-19T10:34:42.020753",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00485",
+    "horodatage": "2025-10-08T01:34:42.020759",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00205",
+    "horodatage": "2025-10-23T00:34:42.020765",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00301",
+    "horodatage": "2025-10-08T22:34:42.020770",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00282",
+    "horodatage": "2025-10-11T07:34:42.020776",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00054",
+    "horodatage": "2025-10-22T01:34:42.020782",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00168",
+    "horodatage": "2025-10-14T18:34:42.020787",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00212",
+    "horodatage": "2025-10-20T11:34:42.020793",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00339",
+    "horodatage": "2025-10-16T14:34:42.020798",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00024",
+    "horodatage": "2025-10-21T03:34:42.020804",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Critique+++"
+  },
+  {
+    "id_appareil": "A00008",
+    "horodatage": "2025-10-12T18:34:42.020810",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00103",
+    "horodatage": "2025-10-14T13:34:42.020815",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00266",
+    "horodatage": "",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00199",
+    "horodatage": "2025-10-14T09:34:42.020827",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00118",
+    "horodatage": "2025-10-27T09:34:42.020833",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00068",
+    "horodatage": "2025-10-21T01:34:42.020839",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00217",
+    "horodatage": "2025-10-15T12:34:42.020845",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00191",
+    "horodatage": "2025-10-27T18:34:42.020850",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00166",
+    "horodatage": "2025-10-10T14:34:42.020856",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00485",
+    "horodatage": "2025-10-11T23:34:42.020862",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00209",
+    "horodatage": "2025-10-28T03:34:42.020868",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00080",
+    "horodatage": "2025-10-27T02:34:42.020873",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00012",
+    "horodatage": "2025-10-11T23:34:42.020879",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00076",
+    "horodatage": "2025-10-25T23:34:42.020884",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00208",
+    "horodatage": "2025-10-28T07:34:42.020890",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00110",
+    "horodatage": "2025-10-15T02:34:42.020895",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00080",
+    "horodatage": "2025-10-11T05:34:42.020901",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00427",
+    "horodatage": "2025-10-21T16:34:42.020907",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00309",
+    "horodatage": "2025-10-23T03:34:42.020912",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00086",
+    "horodatage": "2025-10-09T13:34:42.020918",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00009",
+    "horodatage": "2025-10-21T01:34:42.020924",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00496",
+    "horodatage": "2025-10-21T03:34:42.020930",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00124",
+    "horodatage": "2025-10-28T10:34:42.020935",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00133",
+    "horodatage": "2025-10-21T08:34:42.020941",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00466",
+    "horodatage": "2025-10-22T12:34:42.020946",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00273",
+    "horodatage": "2025-10-18T15:34:42.020952",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00206",
+    "horodatage": "2025-10-28T13:34:42.020957",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00265",
+    "horodatage": "2025-10-26T11:34:42.020963",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Critique+++"
+  },
+  {
+    "id_appareil": "A00434",
+    "horodatage": "2025-10-08T22:34:42.020969",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00181",
+    "horodatage": "2025-10-07T22:34:42.020974",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00280",
+    "horodatage": "2025-10-24T21:34:42.020980",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00124",
+    "horodatage": "2025-10-15T11:34:42.020986",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00299",
+    "horodatage": "2025-10-14T19:34:42.020991",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00099",
+    "horodatage": "2025-10-15T14:34:42.020997",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00290",
+    "horodatage": "2025-10-22T20:34:42.021003",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00158",
+    "horodatage": "2025-10-28T13:34:42.021009",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00425",
+    "horodatage": "2025-10-16T14:34:42.021014",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00025",
+    "horodatage": "2025-10-08T19:34:42.021020",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00007",
+    "horodatage": "2025-10-14T20:34:42.021026",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00168",
+    "horodatage": "2025-10-21T14:34:42.021031",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00092",
+    "horodatage": "2025-10-21T01:34:42.021037",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00081",
+    "horodatage": "2025-10-26T07:34:42.021042",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00150",
+    "horodatage": "2025-10-22T10:34:42.021048",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00317",
+    "horodatage": "2025-10-25T14:34:42.021053",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00346",
+    "horodatage": "2025-10-10T03:34:42.021059",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00456",
+    "horodatage": "2025-10-11T14:34:42.021065",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00053",
+    "horodatage": "2025-10-18T20:34:42.021070",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00459",
+    "horodatage": "2025-10-21T23:34:42.021076",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00097",
+    "horodatage": "2025-10-13T14:34:42.021081",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00053",
+    "horodatage": "2025-10-21T18:34:42.021087",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00395",
+    "horodatage": "",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00436",
+    "horodatage": "2025-10-23T02:34:42.021099",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00437",
+    "horodatage": "2025-10-17T09:34:42.021105",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00068",
+    "horodatage": "2025-10-20T02:34:42.021110",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00066",
+    "horodatage": "2025-10-14T15:34:42.021116",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00302",
+    "horodatage": "2025-10-20T04:34:42.021122",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00450",
+    "horodatage": "2025-10-23T20:34:42.021128",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00390",
+    "horodatage": "2025-10-09T01:34:42.021133",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00066",
+    "horodatage": "2025-10-13T18:34:42.021138",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00165",
+    "horodatage": "2025-10-20T14:34:42.021144",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00348",
+    "horodatage": "2025-10-24T11:34:42.021151",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00068",
+    "horodatage": "2025-10-22T08:34:42.021156",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00326",
+    "horodatage": "2025-10-26T07:34:42.021162",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00231",
+    "horodatage": "2025-10-22T21:34:42.021168",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00491",
+    "horodatage": "2025-10-13T11:34:42.021174",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00350",
+    "horodatage": "2025-10-16T03:34:42.021180",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00074",
+    "horodatage": "2025-10-11T02:34:42.021186",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00271",
+    "horodatage": "2025-10-19T11:34:42.021191",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00048",
+    "horodatage": "2025-10-12T03:34:42.021197",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00140",
+    "horodatage": "2025-10-10T21:34:42.021203",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00191",
+    "horodatage": "2025-10-25T17:34:42.021208",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00203",
+    "horodatage": "2025-10-25T00:34:42.021214",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00478",
+    "horodatage": "2025-10-28T10:34:42.021220",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00207",
+    "horodatage": "2025-10-12T08:34:42.021225",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00296",
+    "horodatage": "2025-10-23T11:34:42.021231",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00462",
+    "horodatage": "2025-10-16T02:34:42.021237",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00058",
+    "horodatage": "2025-10-22T00:34:42.021242",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00466",
+    "horodatage": "2025-10-16T22:34:42.021248",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00077",
+    "horodatage": "2025-10-10T08:34:42.021254",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00333",
+    "horodatage": "2025-10-15T23:34:42.021260",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00221",
+    "horodatage": "2025-10-09T08:34:42.021265",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00014",
+    "horodatage": "2025-10-22T22:34:42.021271",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00467",
+    "horodatage": "2025-10-09T09:34:42.021277",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00414",
+    "horodatage": "2025-10-14T22:34:42.021282",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00184",
+    "horodatage": "2025-10-16T18:34:42.021288",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00027",
+    "horodatage": "2025-10-09T22:34:42.021294",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00145",
+    "horodatage": "2025-10-19T10:34:42.021300",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00054",
+    "horodatage": "2025-10-19T15:34:42.021306",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00135",
+    "horodatage": "2025-10-27T11:34:42.021311",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00209",
+    "horodatage": "2025-10-07T20:34:42.021317",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00289",
+    "horodatage": "2025-10-27T11:34:42.021323",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00466",
+    "horodatage": "2025-10-07T20:34:42.021328",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00353",
+    "horodatage": "2025-10-20T08:34:42.021334",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00052",
+    "horodatage": "2025-10-18T19:34:42.021340",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00348",
+    "horodatage": "2025-10-23T00:34:42.021346",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00438",
+    "horodatage": "2025-10-17T13:34:42.021351",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00266",
+    "horodatage": "2025-10-26T00:34:42.021357",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00167",
+    "horodatage": "2025-10-24T07:34:42.021363",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00193",
+    "horodatage": "2025-10-10T12:34:42.021368",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00436",
+    "horodatage": "2025-10-07T21:34:42.021374",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00487",
+    "horodatage": "2025-10-28T08:34:42.021380",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00177",
+    "horodatage": "2025-10-26T20:34:42.021385",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00123",
+    "horodatage": "2025-10-28T02:34:42.021391",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00391",
+    "horodatage": "2025-10-10T01:34:42.021396",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00115",
+    "horodatage": "2025-10-20T09:34:42.021403",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00004",
+    "horodatage": "2025-10-18T14:34:42.021409",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00496",
+    "horodatage": "2025-10-08T16:34:42.021414",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00331",
+    "horodatage": "2025-10-16T04:34:42.021420",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00170",
+    "horodatage": "2025-10-21T19:34:42.021426",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00305",
+    "horodatage": "2025-10-10T07:34:42.021431",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00149",
+    "horodatage": "2025-10-23T00:34:42.021437",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00103",
+    "horodatage": "2025-10-23T19:34:42.021442",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00116",
+    "horodatage": "2025-10-15T21:34:42.021448",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00217",
+    "horodatage": "2025-10-26T12:34:42.021454",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00332",
+    "horodatage": "2025-10-12T22:34:42.021460",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00308",
+    "horodatage": "2025-10-25T13:34:42.021465",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00059",
+    "horodatage": "2025-10-15T04:34:42.021471",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00493",
+    "horodatage": "2025-10-20T01:34:42.021477",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00159",
+    "horodatage": "2025-10-15T17:34:42.021482",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00154",
+    "horodatage": "2025-10-27T08:34:42.021488",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00218",
+    "horodatage": "2025-10-18T01:34:42.021493",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00320",
+    "horodatage": "2025-10-16T05:34:42.021499",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00030",
+    "horodatage": "2025-10-15T23:34:42.021504",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00340",
+    "horodatage": "",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00320",
+    "horodatage": "2025-10-19T08:34:42.021517",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00103",
+    "horodatage": "2025-10-07T20:34:42.021522",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00441",
+    "horodatage": "2025-10-11T01:34:42.021528",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00369",
+    "horodatage": "2025-10-13T16:34:42.021541",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00309",
+    "horodatage": "2025-10-15T03:34:42.021547",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00362",
+    "horodatage": "2025-10-17T15:34:42.021553",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00224",
+    "horodatage": "2025-10-18T20:34:42.021559",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00251",
+    "horodatage": "2025-10-21T05:34:42.021565",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00225",
+    "horodatage": "2025-10-08T19:34:42.021571",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00020",
+    "horodatage": "2025-10-16T17:34:42.021576",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00274",
+    "horodatage": "2025-10-27T19:34:42.021582",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00370",
+    "horodatage": "2025-10-23T18:34:42.021587",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00101",
+    "horodatage": "2025-10-24T07:34:42.021593",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00156",
+    "horodatage": "2025-10-17T17:34:42.021598",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00346",
+    "horodatage": "2025-10-24T22:34:42.021604",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00383",
+    "horodatage": "2025-10-10T13:34:42.021610",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00006",
+    "horodatage": "2025-10-27T21:34:42.021615",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00316",
+    "horodatage": "2025-10-18T19:34:42.021621",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00244",
+    "horodatage": "2025-10-25T14:34:42.021628",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00031",
+    "horodatage": "2025-10-19T07:34:42.021634",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00439",
+    "horodatage": "2025-10-23T11:34:42.021640",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00351",
+    "horodatage": "2025-10-27T08:34:42.021646",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00236",
+    "horodatage": "2025-10-28T14:34:42.021652",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00174",
+    "horodatage": "2025-10-28T08:34:42.021658",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00393",
+    "horodatage": "2025-10-25T14:34:42.021664",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00147",
+    "horodatage": "2025-10-17T12:34:42.021671",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00444",
+    "horodatage": "2025-10-09T02:34:42.021677",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00290",
+    "horodatage": "2025-10-16T19:34:42.021683",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00048",
+    "horodatage": "2025-10-12T22:34:42.021690",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00070",
+    "horodatage": "2025-10-08T23:34:42.021696",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00401",
+    "horodatage": "2025-10-24T16:34:42.021702",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00168",
+    "horodatage": "2025-10-09T19:34:42.021707",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00165",
+    "horodatage": "2025-10-19T07:34:42.021713",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00125",
+    "horodatage": "2025-10-24T22:34:42.021719",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00390",
+    "horodatage": "2025-10-09T23:34:42.021724",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00304",
+    "horodatage": "2025-10-17T14:34:42.021730",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00103",
+    "horodatage": "2025-10-22T06:34:42.021736",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00007",
+    "horodatage": "2025-10-19T14:34:42.021741",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00402",
+    "horodatage": "2025-10-15T05:34:42.021747",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00261",
+    "horodatage": "2025-10-13T03:34:42.021753",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00043",
+    "horodatage": "2025-10-14T05:34:42.021758",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00285",
+    "horodatage": "2025-10-27T05:34:42.021764",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00381",
+    "horodatage": "2025-10-13T07:34:42.021770",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00096",
+    "horodatage": "2025-10-18T00:34:42.021776",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00180",
+    "horodatage": "2025-10-22T06:34:42.021781",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00151",
+    "horodatage": "2025-10-18T06:34:42.021788",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00196",
+    "horodatage": "2025-10-11T09:34:42.021793",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00112",
+    "horodatage": "2025-10-27T21:34:42.021799",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00490",
+    "horodatage": "2025-10-13T14:34:42.021805",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00063",
+    "horodatage": "2025-10-09T18:34:42.021810",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00091",
+    "horodatage": "2025-10-11T15:34:42.021816",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00142",
+    "horodatage": "2025-10-16T19:34:42.021822",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00126",
+    "horodatage": "2025-10-10T07:34:42.021827",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00439",
+    "horodatage": "2025-10-10T00:34:42.021833",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00115",
+    "horodatage": "2025-10-27T01:34:42.021839",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00181",
+    "horodatage": "2025-10-21T15:34:42.021844",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00110",
+    "horodatage": "2025-10-27T13:34:42.021850",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00036",
+    "horodatage": "2025-10-28T04:34:42.021855",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00380",
+    "horodatage": "2025-10-16T03:34:42.021861",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00093",
+    "horodatage": "2025-10-14T08:34:42.021867",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00276",
+    "horodatage": "2025-10-11T15:34:42.021873",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00205",
+    "horodatage": "2025-10-27T01:34:42.021879",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00221",
+    "horodatage": "2025-10-21T08:34:42.021884",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00292",
+    "horodatage": "2025-10-13T06:34:42.021890",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00238",
+    "horodatage": "2025-10-11T11:34:42.021896",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00478",
+    "horodatage": "2025-10-19T03:34:42.021901",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00451",
+    "horodatage": "2025-10-08T03:34:42.021907",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00337",
+    "horodatage": "2025-10-21T22:34:42.021913",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00376",
+    "horodatage": "2025-10-11T20:34:42.021919",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00346",
+    "horodatage": "2025-10-26T04:34:42.021924",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00071",
+    "horodatage": "2025-10-22T04:34:42.021930",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00339",
+    "horodatage": "2025-10-11T01:34:42.021936",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00206",
+    "horodatage": "2025-10-18T17:34:42.021941",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00019",
+    "horodatage": "2025-10-22T16:34:42.021947",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00166",
+    "horodatage": "2025-10-19T05:34:42.021953",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Critique+++"
+  },
+  {
+    "id_appareil": "A00129",
+    "horodatage": "2025-10-21T23:34:42.021959",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00120",
+    "horodatage": "2025-10-21T00:34:42.021964",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00054",
+    "horodatage": "2025-10-10T20:34:42.021970",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00268",
+    "horodatage": "2025-10-23T03:34:42.021975",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00402",
+    "horodatage": "2025-10-18T11:34:42.021981",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00373",
+    "horodatage": "2025-10-17T11:34:42.021987",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00062",
+    "horodatage": "2025-10-09T23:34:42.021993",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00003",
+    "horodatage": "2025-10-23T07:34:42.021998",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00135",
+    "horodatage": "2025-10-16T00:34:42.022004",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00250",
+    "horodatage": "2025-10-17T03:34:42.022011",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00401",
+    "horodatage": "2025-10-17T16:34:42.022048",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00362",
+    "horodatage": "2025-10-22T07:34:42.022053",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00104",
+    "horodatage": "2025-10-11T20:34:42.022059",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00260",
+    "horodatage": "2025-10-20T09:34:42.022064",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00337",
+    "horodatage": "2025-10-26T20:34:42.022070",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00116",
+    "horodatage": "2025-10-28T15:34:42.022076",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00447",
+    "horodatage": "2025-10-16T03:34:42.022082",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Critique+++"
+  },
+  {
+    "id_appareil": "A00101",
+    "horodatage": "2025-10-11T17:34:42.022088",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00212",
+    "horodatage": "2025-10-26T21:34:42.022093",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00428",
+    "horodatage": "2025-10-14T21:34:42.022107",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00404",
+    "horodatage": "2025-10-15T09:34:42.022113",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00332",
+    "horodatage": "2025-10-25T06:34:42.022119",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00256",
+    "horodatage": "2025-10-24T05:34:42.022124",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00180",
+    "horodatage": "2025-10-16T18:34:42.022130",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00453",
+    "horodatage": "2025-10-23T05:34:42.022135",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00469",
+    "horodatage": "2025-10-14T04:34:42.022141",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00250",
+    "horodatage": "2025-10-23T17:34:42.022146",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00182",
+    "horodatage": "2025-10-10T03:34:42.022157",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00016",
+    "horodatage": "2025-10-11T16:34:42.022163",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00328",
+    "horodatage": "2025-10-16T07:34:42.022169",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00002",
+    "horodatage": "2025-10-19T08:34:42.022174",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00297",
+    "horodatage": "2025-10-15T04:34:42.022180",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00293",
+    "horodatage": "2025-10-18T23:34:42.022186",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00079",
+    "horodatage": "2025-10-13T19:34:42.022191",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00245",
+    "horodatage": "2025-10-14T11:34:42.022197",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00173",
+    "horodatage": "2025-10-23T18:34:42.022203",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00210",
+    "horodatage": "2025-10-23T19:34:42.022208",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00115",
+    "horodatage": "2025-10-18T17:34:42.022213",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00316",
+    "horodatage": "2025-10-21T14:34:42.022219",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00015",
+    "horodatage": "2025-10-09T19:34:42.022224",
+    "type_evenement": "Batterie faible",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Critique+++"
+  },
+  {
+    "id_appareil": "A00299",
+    "horodatage": "2025-10-23T11:34:42.022231",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00481",
+    "horodatage": "2025-10-10T12:34:42.022236",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00230",
+    "horodatage": "2025-10-11T21:34:42.022248",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00132",
+    "horodatage": "2025-10-19T04:34:42.022254",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Warning"
+  },
+  {
+    "id_appareil": "A00326",
+    "horodatage": "2025-10-10T04:34:42.022259",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00128",
+    "horodatage": "",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00080",
+    "horodatage": "2025-10-22T21:34:42.022271",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00343",
+    "horodatage": "",
+    "type_evenement": "Perte de connexion",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Erreur"
+  },
+  {
+    "id_appareil": "A00441",
+    "horodatage": "2025-10-17T12:34:42.022283",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00032",
+    "horodatage": "2025-10-18T11:34:42.022289",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00294",
+    "horodatage": "2025-10-24T14:34:42.022294",
+    "type_evenement": "Temp\u00e9rature anormale",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  },
+  {
+    "id_appareil": "A00219",
+    "horodatage": "2025-10-24T08:34:42.022299",
+    "type_evenement": "Red\u00e9marrage",
+    "message": "\u00c9v\u00e9nement signal\u00e9 par l\u2019appareil.",
+    "niveau": "Info"
+  }
+]
